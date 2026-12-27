@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TeamWork — Together for Equality &amp; Inclusion</title>
+  <meta
+    name="description"
+    content="Join TeamWork to share ideas that uplift economically weak communities and empower persons with disabilities."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="web.css" />
+</head>
+<body id="top">
+  <!-- Skip Link for Accessibility -->
+  <a href="#join-card" class="skip-link">Skip to Join &amp; Share Idea form</a>
+
+  <!-- FIXED HEADER -->
+  <header id="header" class="site-header" role="banner">
+    <div class="header-inner">
+      <!-- Brand / Logo (Preserving User's Exact Logo) -->
+      <a href="#top" class="brand" aria-label="TeamWork Home">
+        <span class="brand-logo-wrap">
+          <img
+            src="data:image/jpeg;base64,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"
+            alt="TeamWork Logo"
+          />
+        </span>
+        <span class="brand-name">Team<span>Work</span></span>
+      </a>
+
+      <!-- Primary Navigation -->
+      <nav id="nav-menu" class="nav-links" aria-label="Main Navigation">
+        <a href="#goal" class="services nav-link" data-i18n="nav_goal">Goal</a>
+        <a href="#know-us" class="services nav-link" data-i18n="nav_know">Know Us</a>
+        <a href="#sources" class="services nav-link" data-i18n="nav_sources">Sources</a>
+        <a href="#customers" class="services nav-link" data-i18n="nav_customers">Customers</a>
+      </nav>
+
+      <!-- Contact + Utility Icons + Login -->
+      <div class="header-actions">
+        <a href="#contact-section" id="contact" class="contact-pill" title="Call or reach us">
+          <span class="contact-label" data-i18n="nav_contact">Contact us</span>
+          <span class="contact-phone"><i class="ri-phone-fill"></i> 9045903783</span>
+        </a>
+
+        <!-- Language Switcher -->
+        <div class="dropdown-wrap">
+          <button
+            type="button"
+            class="icon-btn"
+            id="lang-btn"
+            aria-label="Change language"
+            aria-haspopup="true"
+            aria-expanded="false"
+            title="Language"
+          >
+            <i class="ri-global-line"></i>
+          </button>
+          <div class="dropdown-menu" id="lang-menu" role="menu">
+            <button type="button" class="dropdown-item active" data-lang="en" role="menuitem">English</button>
+            <button type="button" class="dropdown-item" data-lang="hi" role="menuitem">हिंदी (Hindi)</button>
+            <button type="button" class="dropdown-item" data-lang="es" role="menuitem">Español</button>
+          </div>
+        </div>
+
+        <!-- Accessibility Controls -->
+        <div class="dropdown-wrap">
+          <button
+            type="button"
+            class="icon-btn"
+            id="a11y-btn"
+            aria-label="Accessibility options"
+            aria-haspopup="true"
+            aria-expanded="false"
+            title="Accessibility Tools"
+          >
+            <i class="ri-wheelchair-line"></i>
+          </button>
+          <div class="dropdown-menu a11y-menu" id="a11y-menu" role="menu">
+            <p class="dropdown-title">Accessibility</p>
+            <div class="a11y-row">
+              <span>Text Size</span>
+              <div class="a11y-size-btns">
+                <button type="button" id="font-dec" aria-label="Decrease text size">A-</button>
+                <button type="button" id="font-reset" aria-label="Reset text size">A</button>
+                <button type="button" id="font-inc" aria-label="Increase text size">A+</button>
+              </div>
+            </div>
+            <button type="button" class="dropdown-item" id="contrast-toggle">
+              <i class="ri-contrast-2-line"></i> High Contrast Mode
+            </button>
+            <button type="button" class="dropdown-item" id="motion-toggle">
+              <i class="ri-pause-circle-line"></i> Pause Slideshow
+            </button>
+          </div>
+        </div>
+
+        <!-- Support / Customer Service -->
+        <button
+          type="button"
+          class="icon-btn"
+          id="support-btn"
+          aria-label="Customer Service &amp; Helpline"
+          title="24×7 Help &amp; Support"
+        >
+          <i class="ri-customer-service-2-fill"></i>
+        </button>
+
+        <!-- Login Button (Updates when logged in) -->
+        <button type="button" class="login-btn" id="header-login-btn" aria-label="Login or join TeamWork">
+          <i class="ri-user-fill"></i>
+          <span id="header-login-label" data-i18n="nav_login">Login</span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburger-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <i class="ri-menu-3-line"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO SECTION WITH 5-SECOND BACKGROUND SLIDESHOW -->
+    <section id="page1" class="hero" aria-label="Welcome and Share Your Idea">
+      <!-- Background Slideshow Layers -->
+      <div class="slideshow" id="hero-slideshow" aria-hidden="true">
+        <!-- Slide 1: User's Original Raised Hands Background Image -->
+        <div
+          class="slide active"
+          data-caption="Unity &amp; Hands Raised Together"
+          style="background-image: url('https://thumbs.dreamstime.com/b/diverse-group-raised-hands-unity-soft-pastel-background-shadow-silhouettes-illustration-unison-hand-shadows-389479345.jpg');"
+        ></div>
+        <!-- Slide 2: Local Cohesive Illustration — Community Help -->
+        <div
+          class="slide"
+          data-caption="Supporting Families in Need"
+          style="background-image: url('assets/community-help.svg');"
+        ></div>
+        <!-- Slide 3: Local Cohesive Illustration — Disability Inclusion -->
+        <div
+          class="slide"
+          data-caption="Inclusion &amp; Dignity for All"
+          style="background-image: url('assets/disability-inclusion.svg');"
+        ></div>
+        <!-- Slide 4: Local Cohesive Illustration — Education & Empowerment -->
+        <div
+          class="slide"
+          data-caption="Education &amp; Opportunity"
+          style="background-image: url('assets/education-empowerment.svg');"
+        ></div>
+      </div>
+
+      <!-- Subtle Scrim Overlay for Crisp Contrast -->
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Left Hero Content -->
+        <div class="hero-copy">
+          <div class="hero-badges-row">
+            <div class="hero-badge">
+              <i class="ri-heart-pulse-fill"></i>
+              <span data-i18n="hero_badge">Community Powered • Equity &amp; Inclusion</span>
+            </div>
+          </div>
+
+          <div class="founder-spotlight" aria-label="Initiative run by Piyush Kumar Verma">
+            <span class="founder-monogram" aria-hidden="true">PK</span>
+            <div class="founder-text">
+              <span class="founder-kicker">Run By • Initiative Lead</span>
+              <span class="founder-name">Piyush Kumar Verma</span>
+            </div>
+            <i class="ri-verified-badge-fill founder-seal" aria-hidden="true"></i>
+          </div>
+
+          <h1 data-i18n="hero_title">
+            Every Hand Raised Builds a <span class="accent-text">Fairer Tomorrow</span>
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Together, we turn compassion into practical ideas that uplift economically weak families
+            and empower persons with disabilities with dignity, resources, and opportunity.
+          </p>
+
+          <div class="hero-cta-row">
+            <button type="button" class="btn btn-primary" id="hero-share-cta">
+              <i class="ri-lightbulb-flash-line"></i>
+              <span data-i18n="hero_cta_primary">Share Your Idea</span>
+            </button>
+            <a href="#goal" class="btn btn-glass">
+              <i class="ri-compass-3-line"></i>
+              <span data-i18n="hero_cta_secondary">Explore Our Goal</span>
+            </a>
+          </div>
+
+          <!-- Compact Live Stats -->
+          <div class="hero-stats" aria-label="Platform highlights">
+            <div class="stat-pill">
+              <strong id="hero-ideas-count">6</strong>
+              <span>Community Ideas</span>
+            </div>
+            <div class="stat-pill">
+              <strong>24×7</strong>
+              <span>Helpline Ready</span>
+            </div>
+            <div class="stat-pill">
+              <strong>100%</strong>
+              <span>Free &amp; Inclusive</span>
+            </div>
+          </div>
+
+          <!-- Slideshow Controls (5-second cycle + manual controls) -->
+          <div class="slide-controls" aria-label="Background slideshow controls">
+            <button type="button" class="slide-arrow" id="slide-prev" aria-label="Previous background image">
+              <i class="ri-arrow-left-s-line"></i>
+            </button>
+            <div class="slide-dots" id="slide-dots" role="tablist" aria-label="Select slide"></div>
+            <button type="button" class="slide-arrow" id="slide-next" aria-label="Next background image">
+              <i class="ri-arrow-right-s-line"></i>
+            </button>
+            <button type="button" class="slide-arrow" id="slide-pause" aria-label="Pause background slideshow">
+              <i class="ri-pause-line" id="slide-pause-icon"></i>
+            </button>
+            <span class="slide-caption" id="slide-caption">1 / 4 · Unity &amp; Hands Raised Together</span>
+          </div>
+        </div>
+
+        <!-- Right Hero Card: User Profile + Mandatory Idea Login Form -->
+        <aside class="join-card" id="join-card" aria-labelledby="join-card-title">
+          <div class="join-card-header">
+            <span class="mandatory-chip">
+              <i class="ri-shield-check-fill"></i> Member Login &amp; Idea
+            </span>
+            <h2 id="join-card-title" data-i18n="form_title">Join TeamWork &amp; Share Your Idea</h2>
+            <p data-i18n="form_subtitle">
+              Fill your details to log in. Sharing one idea to help economically weak or disabled
+              people is <strong>mandatory</strong>.
+            </p>
+          </div>
+
+          <!-- Logged-In Banner (shown after submitting/logging in) -->
+          <div class="logged-in-banner hidden" id="hero-loggedin-banner">
+            <div class="user-avatar-lg" id="hero-user-avatar">T</div>
+            <div>
+              <p class="welcome-line">Welcome back, <strong id="hero-user-name">Friend</strong>!</p>
+              <p class="welcome-meta" id="hero-user-meta"></p>
+            </div>
+            <button type="button" class="btn-link" id="hero-add-another-btn">Share Another Idea</button>
+          </div>
+
+          <!-- Registration / Login Form -->
+          <form id="hero-idea-form" class="idea-form" novalidate>
+            <div class="form-group">
+              <label for="user-name">Full Name <span class="req">*</span></label>
+              <div class="input-wrap">
+                <i class="ri-user-3-line"></i>
+                <input
+                  type="text"
+                  id="user-name"
+                  name="name"
+                  placeholder="Enter your full name"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+              <small class="error-msg" id="err-name"></small>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="user-age">Age <span class="req">*</span></label>
+                <div class="input-wrap">
+                  <i class="ri-calendar-line"></i>
+                  <input
+                    type="number"
+                    id="user-age"
+                    name="age"
+                    min="10"
+                    max="120"
+                    placeholder="e.g. 24"
+                    required
+                  />
+                </div>
+                <small class="error-msg" id="err-age"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="user-gender">Gender <span class="req">*</span></label>
+                <div class="input-wrap">
+                  <i class="ri-group-line"></i>
+                  <select id="user-gender" name="gender" required>
+                    <option value="">Select gender</option>
+                    <option value="Female">Female</option>
+                    <option value="Male">Male</option>
+                    <option value="Non-binary">Non-binary</option>
+                    <option value="Prefer not to say">Prefer not to say</option>
+                  </select>
+                </div>
+                <small class="error-msg" id="err-gender"></small>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="user-email">Email Address <span class="req">*</span></label>
+              <div class="input-wrap">
+                <i class="ri-mail-line"></i>
+                <input
+                  type="email"
+                  id="user-email"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+              <small class="error-msg" id="err-email"></small>
+            </div>
+
+            <div class="form-group">
+              <label>Idea Category <span class="req">*</span></label>
+              <div class="category-chips" id="hero-category-chips" role="radiogroup" aria-label="Idea category">
+                <button type="button" class="chip active" data-cat="Education">Education</button>
+                <button type="button" class="chip" data-cat="Assistive Tech">Assistive Tech</button>
+                <button type="button" class="chip" data-cat="Healthcare">Healthcare</button>
+                <button type="button" class="chip" data-cat="Livelihood">Livelihood</button>
+                <button type="button" class="chip" data-cat="Food &amp; Shelter">Food &amp; Shelter</button>
+                <button type="button" class="chip" data-cat="Mobility">Mobility</button>
+              </div>
+              <input type="hidden" id="user-category" value="Education" />
+            </div>
+
+            <div class="form-group">
+              <div class="label-between">
+                <label for="user-idea">
+                  Your Idea to Help Economically Weak &amp; Disabled People
+                  <span class="req-pill">MANDATORY</span>
+                </label>
+                <span class="char-counter" id="hero-char-count">0 / 500</span>
+              </div>
+              <textarea
+                id="user-idea"
+                name="idea"
+                rows="3"
+                maxlength="500"
+                placeholder="Describe a practical way to support families facing poverty or make life easier for persons with disabilities..."
+                required
+              ></textarea>
+              <small class="error-msg" id="err-idea"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="ri-login-circle-line"></i>
+              <span>Login &amp; Submit My Idea</span>
+            </button>
+            <p class="form-note">
+              <i class="ri-lock-line"></i> Saved locally in your browser — instant login, no spam.
+            </p>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION: OUR GOAL -->
+    <section id="goal" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Our Goal</span>
+          <h2>Two Pillars, One Shared Promise</h2>
+          <p>
+            Every idea submitted on TeamWork focuses on creating measurable, dignified change for
+            people who need a fair chance the most.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card pillar-economic reveal">
+            <div class="pillar-icon"><i class="ri-hand-heart-fill"></i></div>
+            <h3>Uplifting Economically Weak Communities</h3>
+            <p>
+              Breaking the cycle of poverty through accessible education, nutrition drives, skill
+              workshops, and transparent micro-livelihood opportunities.
+            </p>
+            <ul class="check-list">
+              <li><i class="ri-checkbox-circle-fill"></i> Free school kits, tutoring &amp; scholarship alerts</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Job-ready digital &amp; vocational training</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Community food banks &amp; healthcare camps</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card pillar-inclusion reveal">
+            <div class="pillar-icon"><i class="ri-accessibility-fill"></i></div>
+            <h3>Empowering Persons with Disabilities</h3>
+            <p>
+              Removing physical, digital, and social barriers so every individual can learn, work,
+              travel, and thrive independently with pride.
+            </p>
+            <ul class="check-list">
+              <li><i class="ri-checkbox-circle-fill"></i> Low-cost assistive devices &amp; hearing/vision aids</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Ramp-friendly spaces &amp; accessible transit ideas</li>
+              <li><i class="ri-checkbox-circle-fill"></i> Remote &amp; inclusive employment connections</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Animated Impact Counters -->
+        <div class="counters-grid reveal">
+          <div class="counter-card">
+            <span class="counter-num" data-target="1240">0</span>
+            <span class="counter-label">Families Reached</span>
+          </div>
+          <div class="counter-card">
+            <span class="counter-num" data-target="380">0</span>
+            <span class="counter-label">Assistive Aids Planned</span>
+          </div>
+          <div class="counter-card">
+            <span class="counter-num" data-target="95">0</span>
+            <span class="counter-label">Active Volunteers</span>
+          </div>
+          <div class="counter-card">
+            <span class="counter-num" data-target="28">0</span>
+            <span class="counter-label">Partner Communities</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: KNOW US -->
+    <section id="know-us" class="section section-tinted">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Know Us</span>
+          <h2>How TeamWork Turns Ideas Into Action</h2>
+          <p>
+            Started with a simple belief — teamwork multiplies kindness. Anyone, regardless of age or
+            background, can propose a solution that changes a neighbor's life.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <span class="step-num">01</span>
+            <div class="step-icon"><i class="ri-edit-2-line"></i></div>
+            <h3>Share Your Idea</h3>
+            <p>
+              Log in with your basic profile and submit one thoughtful, practical idea to help
+              economically weak families or persons with disabilities.
+            </p>
+          </div>
+          <div class="step-card reveal">
+            <span class="step-num">02</span>
+            <div class="step-icon"><i class="ri-thumb-up-line"></i></div>
+            <h3>Community Upvotes &amp; Refines</h3>
+            <p>
+              Members browse, support, and upvote high-impact proposals on our live Ideas Board so
+              the most urgent needs rise to the top.
+            </p>
+          </div>
+          <div class="step-card reveal">
+            <span class="step-num">03</span>
+            <div class="step-icon"><i class="ri-rocket-2-line"></i></div>
+            <h3>Connect &amp; Deliver</h3>
+            <p>
+              We match standout ideas with volunteers, donors, and verified local sources to bring
+              real help directly to communities.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: SOURCES & RESOURCES -->
+    <section id="sources" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Sources</span>
+          <h2>Trusted Support &amp; Resource Hub</h2>
+          <p>
+            Explore curated pathways for financial assistance, assistive tools, free learning, and
+            emergency support services.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" id="source-filters" role="tablist" aria-label="Filter sources">
+          <button type="button" class="filter-pill active" data-filter="all">All Sources</button>
+          <button type="button" class="filter-pill" data-filter="financial">Financial Aid</button>
+          <button type="button" class="filter-pill" data-filter="assistive">Assistive Tools</button>
+          <button type="button" class="filter-pill" data-filter="education">Education &amp; Skills</button>
+          <button type="button" class="filter-pill" data-filter="helpline">Helplines</button>
+        </div>
+
+        <div class="sources-grid" id="sources-grid">
+          <article class="source-card reveal" data-type="financial">
+            <div class="source-tag">Financial Aid</div>
+            <h3>Scholarship &amp; Fee-Waiver Guide</h3>
+            <p>Step-by-step checklists for school, college, and vocational grants supporting low-income families.</p>
+            <button type="button" class="btn-text" data-resource="scholarship">View details <i class="ri-arrow-right-line"></i></button>
+          </article>
+
+          <article class="source-card reveal" data-type="assistive">
+            <div class="source-tag tag-coral">Assistive Tools</div>
+            <h3>Mobility &amp; Sensory Aid Directory</h3>
+            <p>Low-cost wheelchairs, Braille kits, screen readers, and hearing support programs in one place.</p>
+            <button type="button" class="btn-text" data-resource="mobility">View details <i class="ri-arrow-right-line"></i></button>
+          </article>
+
+          <article class="source-card reveal" data-type="education">
+            <div class="source-tag tag-sage">Education &amp; Skills</div>
+            <h3>Free Digital Literacy Tracks</h3>
+            <p>Beginner-friendly computer, spoken English, and remote work skills designed for everyone.</p>
+            <button type="button" class="btn-text" data-resource="literacy">View details <i class="ri-arrow-right-line"></i></button>
+          </article>
+
+          <article class="source-card reveal" data-type="financial">
+            <div class="source-tag">Financial Aid</div>
+            <h3>Micro-Business Starter Kit</h3>
+            <p>Practical templates for tailoring, home-food, craft, and repair micro-enterprises.</p>
+            <button type="button" class="btn-text" data-resource="micro">View details <i class="ri-arrow-right-line"></i></button>
+          </article>
+
+          <article class="source-card reveal" data-type="assistive">
+            <div class="source-tag tag-coral">Assistive Tools</div>
+            <h3>Accessible Home Checklist</h3>
+            <p>Affordable upgrades like grab bars, tactile paths, ramps, and high-contrast signage.</p>
+            <button type="button" class="btn-text" data-resource="home">View details <i class="ri-arrow-right-line"></i></button>
+          </article>
+
+          <article class="source-card reveal" data-type="helpline">
+            <div class="source-tag tag-gold">Helplines</div>
+            <h3>Direct Support &amp; Guidance Desk</h3>
+            <p>Call <strong>9045903783</strong> to connect with our coordinator for urgent referrals or volunteering.</p>
+            <button type="button" class="btn-text" data-resource="helpline">View details <i class="ri-arrow-right-line"></i></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: CUSTOMERS / COMMUNITY IDEAS BOARD -->
+    <section id="customers" class="section section-tinted">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Customers &amp; Community</span>
+          <h2>Live Community Ideas Board</h2>
+          <p>
+            Every idea submitted through our login form appears right here. Filter, search, and
+            upvote the ideas you'd love to see happen first.
+          </p>
+        </div>
+
+        <div class="board-toolbar reveal">
+          <div class="search-wrap">
+            <i class="ri-search-line"></i>
+            <input
+              type="search"
+              id="ideas-search"
+              placeholder="Search ideas by keyword or contributor..."
+              aria-label="Search community ideas"
+            />
+          </div>
+          <div class="filter-bar compact" id="idea-filters" role="tablist" aria-label="Filter ideas by category">
+            <button type="button" class="filter-pill active" data-idea-cat="All">All</button>
+            <button type="button" class="filter-pill" data-idea-cat="Education">Education</button>
+            <button type="button" class="filter-pill" data-idea-cat="Assistive Tech">Assistive Tech</button>
+            <button type="button" class="filter-pill" data-idea-cat="Healthcare">Healthcare</button>
+            <button type="button" class="filter-pill" data-idea-cat="Livelihood">Livelihood</button>
+            <button type="button" class="filter-pill" data-idea-cat="Food &amp; Shelter">Food &amp; Shelter</button>
+            <button type="button" class="filter-pill" data-idea-cat="Mobility">Mobility</button>
+          </div>
+        </div>
+
+        <!-- Dynamically Rendered Ideas Grid -->
+        <div class="ideas-grid" id="ideas-grid" aria-live="polite"></div>
+
+        <!-- Empty State -->
+        <div class="empty-state hidden" id="ideas-empty">
+          <i class="ri-lightbulb-line"></i>
+          <p>No ideas match that filter yet. Be the first to add one!</p>
+          <button type="button" class="btn btn-primary" id="empty-add-idea-btn">Share an Idea</button>
+        </div>
+
+        <!-- Testimonials Row -->
+        <div class="voices-grid reveal">
+          <blockquote class="voice-card">
+            <p>“Sharing my evening-tutoring idea connected me with four volunteers in a week. Now 18 children attend free classes.”</p>
+            <footer>— <strong>Meera Nair</strong>, Community Mentor</footer>
+          </blockquote>
+          <blockquote class="voice-card">
+            <p>“Having an easy-to-read form with high contrast mode showed me this platform genuinely cares about accessibility.”</p>
+            <footer>— <strong>Arjun Verma</strong>, Accessibility Advocate</footer>
+          </blockquote>
+          <blockquote class="voice-card">
+            <p>“Our local food-pack drive started as a 3-line idea here. Upvotes helped us gather supplies for 60 families.”</p>
+            <footer>— <strong>Sara Khan</strong>, Neighborhood Volunteer</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: CONTACT US -->
+    <section id="contact-section" class="section">
+      <div class="container">
+        <div class="contact-layout reveal">
+          <div class="contact-info">
+            <span class="eyebrow">Contact Us</span>
+            <h2>Reach Our Team Anytime</h2>
+            <p>
+              Want to volunteer, donate assistive equipment, or partner with TeamWork to turn a
+              community idea into reality? We'd love to hear from you.
+            </p>
+            <div class="contact-cards">
+              <div class="mini-contact-card founder-contact-card">
+                <span class="founder-monogram sm" aria-hidden="true">PK</span>
+                <div>
+                  <span class="mini-label">Run By • Initiative Lead</span>
+                  <strong class="founder-name-inline">Piyush Kumar Verma</strong>
+                </div>
+                <i class="ri-verified-badge-fill founder-seal" aria-hidden="true"></i>
+              </div>
+              <a href="tel:9045903783" class="mini-contact-card">
+                <i class="ri-phone-fill"></i>
+                <div>
+                  <span class="mini-label">Helpline Number</span>
+                  <strong>9045903783</strong>
+                </div>
+              </a>
+              <a href="mailto:support@teamwork-help.org" class="mini-contact-card">
+                <i class="ri-mail-send-fill"></i>
+                <div>
+                  <span class="mini-label">Email Support</span>
+                  <strong>support@teamwork-help.org</strong>
+                </div>
+              </a>
+              <div class="mini-contact-card">
+                <i class="ri-time-fill"></i>
+                <div>
+                  <span class="mini-label">Hours</span>
+                  <strong>Mon – Sun, 8:00 AM – 9:00 PM</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form-card" novalidate>
+            <h3>Send a Quick Message</h3>
+            <div class="form-group">
+              <label for="c-name">Your Name</label>
+              <input type="text" id="c-name" placeholder="Full name" required />
+            </div>
+            <div class="form-group">
+              <label for="c-email">Email</label>
+              <input type="email" id="c-email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="c-msg">Message</label>
+              <textarea id="c-msg" rows="3" placeholder="How can we collaborate or help?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="ri-send-plane-fill"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>TeamWork</strong>
+        <p>Built with compassion to support economically weak families &amp; persons with disabilities.</p>
+        <div class="footer-credit-badge">
+          <span class="founder-monogram xs" aria-hidden="true">PK</span>
+          <span>Run by <strong class="footer-founder-name">Piyush Kumar Verma</strong></span>
+          <i class="ri-verified-badge-fill"></i>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#goal">Goal</a>
+        <a href="#know-us">Know Us</a>
+        <a href="#sources">Sources</a>
+        <a href="#customers">Ideas Board</a>
+        <a href="tel:9045903783">Call 9045903783</a>
+      </div>
+      <p class="footer-copy">© 2026 TeamWork Community Initiative • Proudly Run by Piyush Kumar Verma. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- LOGIN / REGISTER MODAL -->
+  <div class="modal-backdrop hidden" id="login-modal" role="dialog" aria-modal="true" aria-labelledby="login-modal-title">
+    <div class="modal-box">
+      <button type="button" class="modal-close" data-close="login-modal" aria-label="Close login modal">
+        <i class="ri-close-line"></i>
+      </button>
+
+      <!-- When Logged Out -->
+      <div id="modal-auth-view">
+        <div class="modal-header">
+          <h3 id="login-modal-title">Welcome to TeamWork</h3>
+          <p>Log in or register — sharing an idea for helping others is mandatory.</p>
+        </div>
+
+        <div class="modal-tabs" role="tablist">
+          <button type="button" class="modal-tab active" data-auth-tab="signup">New Member</button>
+          <button type="button" class="modal-tab" data-auth-tab="signin">Quick Login</button>
+        </div>
+
+        <!-- Signup Tab -->
+        <form id="modal-signup-form" class="idea-form" novalidate>
+          <div class="form-group">
+            <label for="m-name">Full Name <span class="req">*</span></label>
+            <input type="text" id="m-name" placeholder="Your full name" required />
+            <small class="error-msg" id="m-err-name"></small>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="m-age">Age <span class="req">*</span></label>
+              <input type="number" id="m-age" min="10" max="120" placeholder="Age" required />
+              <small class="error-msg" id="m-err-age"></small>
+            </div>
+            <div class="form-group">
+              <label for="m-gender">Gender <span class="req">*</span></label>
+              <select id="m-gender" required>
+                <option value="">Select</option>
+                <option value="Female">Female</option>
+                <option value="Male">Male</option>
+                <option value="Non-binary">Non-binary</option>
+                <option value="Prefer not to say">Prefer not to say</option>
+              </select>
+              <small class="error-msg" id="m-err-gender"></small>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="m-email">Email Address <span class="req">*</span></label>
+            <input type="email" id="m-email" placeholder="you@example.com" required />
+            <small class="error-msg" id="m-err-email"></small>
+          </div>
+          <div class="form-group">
+            <label for="m-cat">Category</label>
+            <select id="m-cat">
+              <option value="Education">Education</option>
+              <option value="Assistive Tech">Assistive Tech</option>
+              <option value="Healthcare">Healthcare</option>
+              <option value="Livelihood">Livelihood</option>
+              <option value="Food &amp; Shelter">Food &amp; Shelter</option>
+              <option value="Mobility">Mobility</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="m-idea">
+              Idea to Help Weak &amp; Disabled People <span class="req-pill">MANDATORY</span>
+            </label>
+            <textarea
+              id="m-idea"
+              rows="3"
+              maxlength="500"
+              placeholder="Write your idea here (required to log in)..."
+              required
+            ></textarea>
+            <small class="error-msg" id="m-err-idea"></small>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Create Profile &amp; Submit Idea</button>
+        </form>
+
+        <!-- Signin Tab (Email + Mandatory Idea) -->
+        <form id="modal-signin-form" class="idea-form hidden" novalidate>
+          <div class="form-group">
+            <label for="s-email">Email Address <span class="req">*</span></label>
+            <input type="email" id="s-email" placeholder="Enter your registered email" required />
+            <small class="error-msg" id="s-err-email"></small>
+          </div>
+          <div class="form-group">
+            <label for="s-cat">Category</label>
+            <select id="s-cat">
+              <option value="Education">Education</option>
+              <option value="Assistive Tech">Assistive Tech</option>
+              <option value="Healthcare">Healthcare</option>
+              <option value="Livelihood">Livelihood</option>
+              <option value="Food &amp; Shelter">Food &amp; Shelter</option>
+              <option value="Mobility">Mobility</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="s-idea">
+              Today's Idea to Help Others <span class="req-pill">MANDATORY</span>
+            </label>
+            <textarea
+              id="s-idea"
+              rows="3"
+              maxlength="500"
+              placeholder="Share a quick idea to help economically weak or disabled people..."
+              required
+            ></textarea>
+            <small class="error-msg" id="s-err-idea"></small>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Login &amp; Share Idea</button>
+        </form>
+      </div>
+
+      <!-- When Logged In -->
+      <div id="modal-profile-view" class="hidden">
+        <div class="profile-summary">
+          <div class="user-avatar-xl" id="profile-avatar">U</div>
+          <h3 id="profile-name">Member</h3>
+          <p id="profile-details"></p>
+          <div class="profile-stats">
+            <div><strong id="profile-idea-count">0</strong><span>Ideas Shared</span></div>
+          </div>
+          <div class="profile-ideas-list" id="profile-ideas-list"></div>
+          <div class="profile-actions">
+            <button type="button" class="btn btn-primary" id="profile-new-idea-btn">Add Another Idea</button>
+            <button type="button" class="btn btn-outline-danger" id="logout-btn">Log Out</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUPPORT / HELPLINE MODAL -->
+  <div class="modal-backdrop hidden" id="support-modal" role="dialog" aria-modal="true" aria-labelledby="support-modal-title">
+    <div class="modal-box">
+      <button type="button" class="modal-close" data-close="support-modal" aria-label="Close support modal">
+        <i class="ri-close-line"></i>
+      </button>
+      <div class="modal-header">
+        <h3 id="support-modal-title"><i class="ri-customer-service-2-fill"></i> Help &amp; Helpline</h3>
+        <p>We are here to guide you with support requests, volunteering, or sharing ideas.</p>
+      </div>
+      <div class="helpline-box">
+        <span>24×7 Support Helpline</span>
+        <a href="tel:9045903783">9045903783</a>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>Why is the Idea field mandatory to log in?</summary>
+          <p>TeamWork is built around collective action — every member brings at least one caring idea to uplift economically weak people or persons with disabilities.</p>
+        </details>
+        <details>
+          <summary>Where do submitted ideas appear?</summary>
+          <p>Your idea is posted immediately on the Live Community Ideas Board under the Customers section, where others can read and upvote it.</p>
+        </details>
+        <details>
+          <summary>Is this service free and accessible?</summary>
+          <p>Yes! Use the wheelchair icon in the top bar anytime to enlarge text, toggle high contrast, or pause the background slideshow.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESOURCE DETAIL MODAL -->
+  <div class="modal-backdrop hidden" id="resource-modal" role="dialog" aria-modal="true" aria-labelledby="resource-modal-title">
+    <div class="modal-box">
+      <button type="button" class="modal-close" data-close="resource-modal" aria-label="Close resource details">
+        <i class="ri-close-line"></i>
+      </button>
+      <div class="modal-header">
+        <span class="source-tag" id="res-modal-tag">Resource</span>
+        <h3 id="resource-modal-title">Details</h3>
+      </div>
+      <div id="res-modal-body" class="res-modal-body"></div>
+      <button type="button" class="btn btn-primary btn-full" data-close="resource-modal">Got it</button>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
